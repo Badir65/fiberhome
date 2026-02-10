@@ -8,7 +8,6 @@ const navLinks = [
   { name: "Xidmətlər", href: "#services" },
   { name: "Tariflər", href: "#plans" },
   { name: "Üstünlüklərimiz", href: "#features" },
-  { name: "Rəylər", href: "#testimonials" },
   { name: "FAQ", href: "#faq" },
 ];
 
